@@ -1,0 +1,694 @@
+{
+  "date": "2026-11-29",
+  "status": "verified",
+  "source": "https://playdaily.org/noillirk",
+  "checkedAt": "2026-11-29T05:59:58Z",
+  "rounds": [
+    {
+      "question": "Name something a teenager borrows and forgets to return",
+      "hint": "Think of the thing teens often need for snacks, rides, or a quick purchase.",
+      "answers": [
+        {
+          "text": "Money",
+          "points": 100
+        },
+        {
+          "text": "Clothes",
+          "points": 64
+        },
+        {
+          "text": "Phone charger",
+          "points": 64
+        },
+        {
+          "text": "Pen",
+          "points": 64
+        },
+        {
+          "text": "Headphones",
+          "points": 32
+        },
+        {
+          "text": "Book",
+          "points": 32
+        },
+        {
+          "text": "Video game",
+          "points": 32
+        },
+        {
+          "text": "Jewelry",
+          "points": 32
+        },
+        {
+          "text": "Makeup",
+          "points": 32
+        },
+        {
+          "text": "Phone",
+          "points": 16
+        },
+        {
+          "text": "Car",
+          "points": 16
+        },
+        {
+          "text": "Hairbrush",
+          "points": 16
+        },
+        {
+          "text": "Laptop",
+          "points": 16
+        },
+        {
+          "text": "Backpack",
+          "points": 16
+        },
+        {
+          "text": "Bicycle",
+          "points": 16
+        },
+        {
+          "text": "Umbrella",
+          "points": 8
+        },
+        {
+          "text": "Calculator",
+          "points": 4
+        },
+        {
+          "text": "Sunglasses",
+          "points": 4
+        },
+        {
+          "text": "Hair straightener",
+          "points": 4
+        },
+        {
+          "text": "Perfume",
+          "points": 4
+        },
+        {
+          "text": "Tool kit",
+          "points": 4
+        },
+        {
+          "text": "Towel",
+          "points": 4
+        },
+        {
+          "text": "Water bottle",
+          "points": 4
+        },
+        {
+          "text": "Sports ball",
+          "points": 4
+        },
+        {
+          "text": "Skateboard",
+          "points": 4
+        },
+        {
+          "text": "DVD",
+          "points": 4
+        }
+      ]
+    },
+    {
+      "question": "Name a discovery about a house that would make you back out of buying it",
+      "hint": "Imagine the inspector pointing out an unexpected supernatural tenant.",
+      "answers": [
+        {
+          "text": "Haunted",
+          "points": 100
+        },
+        {
+          "text": "Termites",
+          "points": 64
+        },
+        {
+          "text": "Mold",
+          "points": 64
+        },
+        {
+          "text": "Price went up",
+          "points": 64
+        },
+        {
+          "text": "Leaky roof",
+          "points": 32
+        },
+        {
+          "text": "Bad foundation",
+          "points": 32
+        },
+        {
+          "text": "Flood risk",
+          "points": 16
+        },
+        {
+          "text": "Water damage",
+          "points": 16
+        },
+        {
+          "text": "Fire damage",
+          "points": 8
+        },
+        {
+          "text": "Asbestos",
+          "points": 4
+        },
+        {
+          "text": "Lead paint",
+          "points": 4
+        },
+        {
+          "text": "Radon",
+          "points": 4
+        },
+        {
+          "text": "Pest infestation",
+          "points": 4
+        },
+        {
+          "text": "Rats",
+          "points": 4
+        },
+        {
+          "text": "Bedbugs",
+          "points": 4
+        },
+        {
+          "text": "Roaches",
+          "points": 4
+        },
+        {
+          "text": "Faulty wiring",
+          "points": 4
+        },
+        {
+          "text": "Bad plumbing",
+          "points": 4
+        },
+        {
+          "text": "Sewage backup",
+          "points": 4
+        }
+      ]
+    },
+    {
+      "question": "Name something you might be hired to do for a wedding",
+      "hint": "Which task keeps guests fed throughout the reception?",
+      "answers": [
+        {
+          "text": "Cater",
+          "points": 100
+        },
+        {
+          "text": "Play music",
+          "points": 64
+        },
+        {
+          "text": "Take pictures",
+          "points": 64
+        },
+        {
+          "text": "Provide flowers",
+          "points": 64
+        },
+        {
+          "text": "Plan it",
+          "points": 32
+        },
+        {
+          "text": "Make the cake",
+          "points": 32
+        },
+        {
+          "text": "Decorate",
+          "points": 32
+        },
+        {
+          "text": "Officiate the ceremony",
+          "points": 16
+        },
+        {
+          "text": "Film the wedding",
+          "points": 16
+        },
+        {
+          "text": "Serve drinks",
+          "points": 8
+        },
+        {
+          "text": "Do hair",
+          "points": 8
+        },
+        {
+          "text": "Do makeup",
+          "points": 8
+        },
+        {
+          "text": "Drive the couple",
+          "points": 4
+        },
+        {
+          "text": "Make invitations",
+          "points": 4
+        },
+        {
+          "text": "Make the wedding dress",
+          "points": 4
+        },
+        {
+          "text": "Serve the food",
+          "points": 4
+        },
+        {
+          "text": "Set up chairs",
+          "points": 4
+        },
+        {
+          "text": "Rent out a venue",
+          "points": 4
+        },
+        {
+          "text": "Coordinate the ceremony",
+          "points": 4
+        },
+        {
+          "text": "Be an usher",
+          "points": 4
+        },
+        {
+          "text": "Provide security",
+          "points": 4
+        },
+        {
+          "text": "Clean up afterward",
+          "points": 4
+        }
+      ]
+    },
+    {
+      "question": "Name something that makes people smile",
+      "hint": "Picture a short story told just to get a laugh from the group.",
+      "answers": [
+        {
+          "text": "Joke",
+          "points": 100
+        },
+        {
+          "text": "Clown",
+          "points": 64
+        },
+        {
+          "text": "Comedian",
+          "points": 64
+        },
+        {
+          "text": "Babies",
+          "points": 64
+        },
+        {
+          "text": "Laughter",
+          "points": 32
+        },
+        {
+          "text": "Partner",
+          "points": 32
+        },
+        {
+          "text": "Dogs",
+          "points": 32
+        },
+        {
+          "text": "Cats",
+          "points": 32
+        },
+        {
+          "text": "Friends",
+          "points": 32
+        },
+        {
+          "text": "Family",
+          "points": 16
+        },
+        {
+          "text": "Gifts",
+          "points": 16
+        },
+        {
+          "text": "Compliments",
+          "points": 16
+        },
+        {
+          "text": "Good news",
+          "points": 8
+        },
+        {
+          "text": "Money",
+          "points": 8
+        },
+        {
+          "text": "Music",
+          "points": 8
+        },
+        {
+          "text": "Sunshine",
+          "points": 8
+        },
+        {
+          "text": "Flowers",
+          "points": 8
+        },
+        {
+          "text": "Ice cream",
+          "points": 8
+        },
+        {
+          "text": "Chocolate",
+          "points": 8
+        },
+        {
+          "text": "Good food",
+          "points": 8
+        },
+        {
+          "text": "Funny movie",
+          "points": 8
+        },
+        {
+          "text": "Funny face",
+          "points": 8
+        }
+      ]
+    },
+    {
+      "question": "Name a place people used to dress up for but now go to casually",
+      "hint": "Think of the weekly gathering where people once chose their Sunday best.",
+      "answers": [
+        {
+          "text": "Church",
+          "points": 100
+        },
+        {
+          "text": "Movie theater",
+          "points": 64
+        },
+        {
+          "text": "Restaurant",
+          "points": 64
+        },
+        {
+          "text": "Airplane",
+          "points": 32
+        },
+        {
+          "text": "Wedding",
+          "points": 32
+        },
+        {
+          "text": "Work",
+          "points": 32
+        },
+        {
+          "text": "School",
+          "points": 32
+        },
+        {
+          "text": "Live theater",
+          "points": 32
+        },
+        {
+          "text": "Funeral",
+          "points": 16
+        },
+        {
+          "text": "Grocery store",
+          "points": 8
+        },
+        {
+          "text": "Bank",
+          "points": 8
+        },
+        {
+          "text": "Courthouse",
+          "points": 8
+        },
+        {
+          "text": "Doctor's office",
+          "points": 8
+        },
+        {
+          "text": "Sporting event",
+          "points": 8
+        },
+        {
+          "text": "Concert",
+          "points": 8
+        },
+        {
+          "text": "Nightclub",
+          "points": 8
+        },
+        {
+          "text": "Bar",
+          "points": 8
+        },
+        {
+          "text": "Casino",
+          "points": 8
+        },
+        {
+          "text": "Shopping mall",
+          "points": 8
+        },
+        {
+          "text": "Pharmacy",
+          "points": 4
+        },
+        {
+          "text": "Golf course",
+          "points": 4
+        },
+        {
+          "text": "Country club",
+          "points": 4
+        },
+        {
+          "text": "Gym",
+          "points": 4
+        },
+        {
+          "text": "Beach",
+          "points": 4
+        }
+      ]
+    },
+    {
+      "question": "Name something people blame when their cooking goes wrong",
+      "hint": "What written instructions might a cook say they followed exactly?",
+      "answers": [
+        {
+          "text": "The recipe",
+          "points": 100
+        },
+        {
+          "text": "The oven",
+          "points": 64
+        },
+        {
+          "text": "Bad ingredients",
+          "points": 64
+        },
+        {
+          "text": "Lack of cooking skills",
+          "points": 64
+        },
+        {
+          "text": "Their phone",
+          "points": 32
+        },
+        {
+          "text": "Not enough time",
+          "points": 32
+        },
+        {
+          "text": "Wrong heat setting",
+          "points": 32
+        },
+        {
+          "text": "The wrong pan",
+          "points": 32
+        },
+        {
+          "text": "Wrong measurements",
+          "points": 32
+        },
+        {
+          "text": "Themselves",
+          "points": 8
+        },
+        {
+          "text": "The stove",
+          "points": 8
+        },
+        {
+          "text": "Leaving it on too long",
+          "points": 8
+        },
+        {
+          "text": "Taking it off too soon",
+          "points": 8
+        },
+        {
+          "text": "Not following the recipe",
+          "points": 8
+        },
+        {
+          "text": "Someone helping",
+          "points": 8
+        },
+        {
+          "text": "The children",
+          "points": 8
+        },
+        {
+          "text": "Drinking alcohol",
+          "points": 8
+        },
+        {
+          "text": "Being tired",
+          "points": 8
+        },
+        {
+          "text": "Stress",
+          "points": 8
+        },
+        {
+          "text": "Their pets",
+          "points": 4
+        },
+        {
+          "text": "Guests arriving early",
+          "points": 4
+        },
+        {
+          "text": "A cramped kitchen",
+          "points": 4
+        },
+        {
+          "text": "A dull knife",
+          "points": 4
+        },
+        {
+          "text": "A faulty thermometer",
+          "points": 4
+        },
+        {
+          "text": "Not preheating the oven",
+          "points": 4
+        },
+        {
+          "text": "Not thawing the food",
+          "points": 4
+        },
+        {
+          "text": "Not stirring",
+          "points": 4
+        },
+        {
+          "text": "Too many people in the kitchen",
+          "points": 4
+        },
+        {
+          "text": "Poor lighting",
+          "points": 4
+        }
+      ]
+    },
+    {
+      "question": "Name a chore kids do to earn their allowance",
+      "hint": "Which after-meal task might be traded for a little pocket money?",
+      "answers": [
+        {
+          "text": "Wash dishes",
+          "points": 100
+        },
+        {
+          "text": "Take out trash",
+          "points": 64
+        },
+        {
+          "text": "Clean room",
+          "points": 64
+        },
+        {
+          "text": "Mow lawn",
+          "points": 64
+        },
+        {
+          "text": "Vacuum",
+          "points": 16
+        },
+        {
+          "text": "Dust furniture",
+          "points": 16
+        },
+        {
+          "text": "Sweep floors",
+          "points": 16
+        },
+        {
+          "text": "Mop floors",
+          "points": 16
+        },
+        {
+          "text": "Do laundry",
+          "points": 16
+        },
+        {
+          "text": "Fold laundry",
+          "points": 4
+        },
+        {
+          "text": "Put away laundry",
+          "points": 4
+        },
+        {
+          "text": "Make beds",
+          "points": 4
+        },
+        {
+          "text": "Walk the dog",
+          "points": 4
+        },
+        {
+          "text": "Feed pets",
+          "points": 4
+        },
+        {
+          "text": "Clean the bathroom",
+          "points": 4
+        },
+        {
+          "text": "Wash the car",
+          "points": 4
+        },
+        {
+          "text": "Rake leaves",
+          "points": 4
+        },
+        {
+          "text": "Shovel snow",
+          "points": 4
+        },
+        {
+          "text": "Water plants",
+          "points": 4
+        }
+      ]
+    }
+  ]
+}
