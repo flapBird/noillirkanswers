@@ -1,0 +1,790 @@
+{
+  "date": "2026-11-30",
+  "status": "verified",
+  "source": "https://playdaily.org/noillirk",
+  "checkedAt": "2026-11-30T05:18:43Z",
+  "rounds": [
+    {
+      "question": "Name something a couple might break up over if they disagreed about it",
+      "hint": "Think of a disagreement about money and how it should be managed.",
+      "answers": [
+        {
+          "text": "Finances",
+          "points": 100
+        },
+        {
+          "text": "Having kids",
+          "points": 64
+        },
+        {
+          "text": "Showing affection",
+          "points": 64
+        },
+        {
+          "text": "Religion",
+          "points": 64
+        },
+        {
+          "text": "Fidelity",
+          "points": 32
+        },
+        {
+          "text": "Parenting",
+          "points": 32
+        },
+        {
+          "text": "Politics",
+          "points": 16
+        },
+        {
+          "text": "Where to live",
+          "points": 16
+        },
+        {
+          "text": "Getting married",
+          "points": 16
+        },
+        {
+          "text": "Sex",
+          "points": 4
+        },
+        {
+          "text": "Careers",
+          "points": 4
+        },
+        {
+          "text": "Household chores",
+          "points": 4
+        },
+        {
+          "text": "Alcohol use",
+          "points": 4
+        },
+        {
+          "text": "Drug use",
+          "points": 4
+        },
+        {
+          "text": "Smoking",
+          "points": 4
+        },
+        {
+          "text": "Time with family",
+          "points": 4
+        },
+        {
+          "text": "In-laws",
+          "points": 4
+        },
+        {
+          "text": "Friends",
+          "points": 4
+        },
+        {
+          "text": "Time together",
+          "points": 4
+        }
+      ]
+    },
+    {
+      "question": "Name something a child loses on a field trip",
+      "hint": "What small personal item might slip out of a pocket while everyone is exploring?",
+      "answers": [
+        {
+          "text": "Money",
+          "points": 100
+        },
+        {
+          "text": "Jacket",
+          "points": 64
+        },
+        {
+          "text": "Backpack",
+          "points": 64
+        },
+        {
+          "text": "Hat",
+          "points": 64
+        },
+        {
+          "text": "Lunch",
+          "points": 32
+        },
+        {
+          "text": "Water bottle",
+          "points": 32
+        },
+        {
+          "text": "Shoe",
+          "points": 32
+        },
+        {
+          "text": "Their group",
+          "points": 32
+        },
+        {
+          "text": "Phone",
+          "points": 32
+        },
+        {
+          "text": "Glasses",
+          "points": 16
+        },
+        {
+          "text": "Toy",
+          "points": 16
+        },
+        {
+          "text": "Permission slip",
+          "points": 16
+        },
+        {
+          "text": "Lunch box",
+          "points": 16
+        },
+        {
+          "text": "Glove",
+          "points": 16
+        },
+        {
+          "text": "Admission ticket",
+          "points": 8
+        },
+        {
+          "text": "Name tag",
+          "points": 8
+        },
+        {
+          "text": "Pencil",
+          "points": 8
+        },
+        {
+          "text": "Worksheet",
+          "points": 8
+        },
+        {
+          "text": "Scarf",
+          "points": 8
+        },
+        {
+          "text": "Souvenir",
+          "points": 8
+        },
+        {
+          "text": "Camera",
+          "points": 8
+        },
+        {
+          "text": "Their way",
+          "points": 8
+        },
+        {
+          "text": "Watch",
+          "points": 4
+        },
+        {
+          "text": "Hair tie",
+          "points": 4
+        },
+        {
+          "text": "Jewelry",
+          "points": 4
+        },
+        {
+          "text": "Umbrella",
+          "points": 4
+        },
+        {
+          "text": "Book",
+          "points": 4
+        },
+        {
+          "text": "Sock",
+          "points": 4
+        },
+        {
+          "text": "Bus pass",
+          "points": 4
+        },
+        {
+          "text": "Tooth",
+          "points": 4
+        },
+        {
+          "text": "Balance",
+          "points": 4
+        },
+        {
+          "text": "Temper",
+          "points": 4
+        }
+      ]
+    },
+    {
+      "question": "If a 10-year-old ran a restaurant, name something you might see on the menu",
+      "hint": "Imagine a child's favorite dinner choice written on a menu in crayon.",
+      "answers": [
+        {
+          "text": "Pizza",
+          "points": 100
+        },
+        {
+          "text": "Candy",
+          "points": 64
+        },
+        {
+          "text": "Hot dogs",
+          "points": 64
+        },
+        {
+          "text": "Ice cream",
+          "points": 64
+        },
+        {
+          "text": "Hamburgers",
+          "points": 32
+        },
+        {
+          "text": "Peanut butter and jelly sandwiches",
+          "points": 32
+        },
+        {
+          "text": "French fries",
+          "points": 32
+        },
+        {
+          "text": "Chicken nuggets",
+          "points": 16
+        },
+        {
+          "text": "Macaroni and cheese",
+          "points": 16
+        },
+        {
+          "text": "Spaghetti",
+          "points": 8
+        },
+        {
+          "text": "Tacos",
+          "points": 8
+        },
+        {
+          "text": "Cookies",
+          "points": 8
+        },
+        {
+          "text": "Cake",
+          "points": 8
+        },
+        {
+          "text": "Chocolate milk",
+          "points": 8
+        },
+        {
+          "text": "Pancakes",
+          "points": 8
+        },
+        {
+          "text": "Popcorn",
+          "points": 8
+        },
+        {
+          "text": "Grilled cheese sandwiches",
+          "points": 4
+        },
+        {
+          "text": "Chicken wings",
+          "points": 4
+        },
+        {
+          "text": "Nachos",
+          "points": 4
+        },
+        {
+          "text": "Corn dogs",
+          "points": 4
+        },
+        {
+          "text": "Donuts",
+          "points": 4
+        },
+        {
+          "text": "Brownies",
+          "points": 4
+        },
+        {
+          "text": "Cupcakes",
+          "points": 4
+        },
+        {
+          "text": "Milkshakes",
+          "points": 4
+        },
+        {
+          "text": "Soda",
+          "points": 4
+        },
+        {
+          "text": "Chips",
+          "points": 4
+        }
+      ]
+    },
+    {
+      "question": "Name a food with almost no calories",
+      "hint": "Picture the crisp vegetable often served as a low calorie snack.",
+      "answers": [
+        {
+          "text": "Lettuce",
+          "points": 100
+        },
+        {
+          "text": "Celery",
+          "points": 64
+        },
+        {
+          "text": "Tomato",
+          "points": 64
+        },
+        {
+          "text": "Cucumber",
+          "points": 32
+        },
+        {
+          "text": "Radish",
+          "points": 32
+        },
+        {
+          "text": "Spinach",
+          "points": 32
+        },
+        {
+          "text": "Cabbage",
+          "points": 32
+        },
+        {
+          "text": "Broccoli",
+          "points": 32
+        },
+        {
+          "text": "Cauliflower",
+          "points": 16
+        },
+        {
+          "text": "Zucchini",
+          "points": 16
+        },
+        {
+          "text": "Mushrooms",
+          "points": 16
+        },
+        {
+          "text": "Asparagus",
+          "points": 8
+        },
+        {
+          "text": "Green beans",
+          "points": 8
+        },
+        {
+          "text": "Bell pepper",
+          "points": 8
+        },
+        {
+          "text": "Carrot",
+          "points": 8
+        },
+        {
+          "text": "Pickle",
+          "points": 8
+        },
+        {
+          "text": "Watermelon",
+          "points": 8
+        },
+        {
+          "text": "Strawberries",
+          "points": 8
+        },
+        {
+          "text": "Grapefruit",
+          "points": 8
+        },
+        {
+          "text": "Apple",
+          "points": 8
+        },
+        {
+          "text": "Orange",
+          "points": 8
+        }
+      ]
+    },
+    {
+      "question": "Name something a coworker does that ruins your lunch break",
+      "hint": "Think of the coworker who keeps talking shop when you're trying to unplug.",
+      "answers": [
+        {
+          "text": "Talks about work",
+          "points": 100
+        },
+        {
+          "text": "Steals your lunch",
+          "points": 64
+        },
+        {
+          "text": "Heats up smelly food",
+          "points": 64
+        },
+        {
+          "text": "Chews loudly",
+          "points": 64
+        },
+        {
+          "text": "Gives you a task",
+          "points": 32
+        },
+        {
+          "text": "Schedules a lunchtime meeting",
+          "points": 32
+        },
+        {
+          "text": "Complains nonstop",
+          "points": 32
+        },
+        {
+          "text": "Calls you during lunch",
+          "points": 32
+        },
+        {
+          "text": "Plays loud videos",
+          "points": 32
+        },
+        {
+          "text": "Leaves the break room filthy",
+          "points": 16
+        },
+        {
+          "text": "Talks loudly on the phone",
+          "points": 16
+        },
+        {
+          "text": "Comes back late from their break",
+          "points": 16
+        },
+        {
+          "text": "Gossips about coworkers",
+          "points": 16
+        },
+        {
+          "text": "Comments on what you eat",
+          "points": 8
+        },
+        {
+          "text": "Asks nosy questions",
+          "points": 8
+        },
+        {
+          "text": "Hogs the microwave",
+          "points": 8
+        },
+        {
+          "text": "Sits with you uninvited",
+          "points": 8
+        },
+        {
+          "text": "Coughs over your food",
+          "points": 8
+        },
+        {
+          "text": "Smokes near you",
+          "points": 8
+        },
+        {
+          "text": "Passes gas",
+          "points": 8
+        },
+        {
+          "text": "Burps loudly",
+          "points": 8
+        },
+        {
+          "text": "Takes your seat",
+          "points": 8
+        },
+        {
+          "text": "Throws away your lunch",
+          "points": 8
+        },
+        {
+          "text": "Flirts with you",
+          "points": 4
+        },
+        {
+          "text": "Clips their nails",
+          "points": 4
+        },
+        {
+          "text": "Changes the TV channel",
+          "points": 4
+        },
+        {
+          "text": "Turns off the lights",
+          "points": 4
+        },
+        {
+          "text": "Takes your utensils",
+          "points": 4
+        },
+        {
+          "text": "Drinks the last coffee",
+          "points": 4
+        },
+        {
+          "text": "Sprays cleaner near your food",
+          "points": 4
+        },
+        {
+          "text": "Blocks your car in",
+          "points": 4
+        },
+        {
+          "text": "Changes the thermostat",
+          "points": 4
+        },
+        {
+          "text": "Asks for a ride to get lunch",
+          "points": 4
+        }
+      ]
+    },
+    {
+      "question": "Name somewhere you'd stop after dropping the kids at school",
+      "hint": "Where might a parent grab a cup of caffeine before heading to work?",
+      "answers": [
+        {
+          "text": "Coffee shop",
+          "points": 100
+        },
+        {
+          "text": "Work",
+          "points": 64
+        },
+        {
+          "text": "Grocery store",
+          "points": 64
+        },
+        {
+          "text": "Home",
+          "points": 64
+        },
+        {
+          "text": "Gym",
+          "points": 32
+        },
+        {
+          "text": "Gas station",
+          "points": 32
+        },
+        {
+          "text": "Diner",
+          "points": 32
+        },
+        {
+          "text": "Bank",
+          "points": 32
+        },
+        {
+          "text": "Pharmacy",
+          "points": 32
+        },
+        {
+          "text": "Post office",
+          "points": 8
+        },
+        {
+          "text": "Bakery",
+          "points": 8
+        },
+        {
+          "text": "Park",
+          "points": 8
+        },
+        {
+          "text": "Friend's house",
+          "points": 8
+        },
+        {
+          "text": "Shopping mall",
+          "points": 8
+        },
+        {
+          "text": "Doctor's office",
+          "points": 8
+        },
+        {
+          "text": "Hair salon",
+          "points": 8
+        },
+        {
+          "text": "Library",
+          "points": 8
+        },
+        {
+          "text": "Dentist",
+          "points": 8
+        },
+        {
+          "text": "Dry cleaners",
+          "points": 8
+        },
+        {
+          "text": "Hardware store",
+          "points": 4
+        },
+        {
+          "text": "Pet store",
+          "points": 4
+        },
+        {
+          "text": "Liquor store",
+          "points": 4
+        },
+        {
+          "text": "Laundromat",
+          "points": 4
+        },
+        {
+          "text": "Nail salon",
+          "points": 4
+        },
+        {
+          "text": "Spa",
+          "points": 4
+        },
+        {
+          "text": "Thrift store",
+          "points": 4
+        },
+        {
+          "text": "Beach",
+          "points": 4
+        },
+        {
+          "text": "Walking trail",
+          "points": 4
+        },
+        {
+          "text": "Bus stop",
+          "points": 4
+        }
+      ]
+    },
+    {
+      "question": "Name something you might associate with the color black",
+      "hint": "Picture the darkest part of the day when the sun has gone down.",
+      "answers": [
+        {
+          "text": "Night",
+          "points": 100
+        },
+        {
+          "text": "White",
+          "points": 64
+        },
+        {
+          "text": "Witch",
+          "points": 64
+        },
+        {
+          "text": "Dark",
+          "points": 64
+        },
+        {
+          "text": "Dress",
+          "points": 32
+        },
+        {
+          "text": "Funeral",
+          "points": 32
+        },
+        {
+          "text": "Cat",
+          "points": 32
+        },
+        {
+          "text": "Coal",
+          "points": 32
+        },
+        {
+          "text": "Crow",
+          "points": 32
+        },
+        {
+          "text": "Coffee",
+          "points": 16
+        },
+        {
+          "text": "Hair",
+          "points": 8
+        },
+        {
+          "text": "Licorice",
+          "points": 8
+        },
+        {
+          "text": "Tire",
+          "points": 8
+        },
+        {
+          "text": "Ink",
+          "points": 8
+        },
+        {
+          "text": "Charcoal",
+          "points": 8
+        },
+        {
+          "text": "Soot",
+          "points": 8
+        },
+        {
+          "text": "Smoke",
+          "points": 8
+        },
+        {
+          "text": "Shoes",
+          "points": 8
+        },
+        {
+          "text": "Suit",
+          "points": 8
+        },
+        {
+          "text": "Death",
+          "points": 8
+        },
+        {
+          "text": "Mascara",
+          "points": 4
+        },
+        {
+          "text": "Eyeliner",
+          "points": 4
+        },
+        {
+          "text": "Piano keys",
+          "points": 4
+        },
+        {
+          "text": "Magic",
+          "points": 4
+        },
+        {
+          "text": "Evil",
+          "points": 4
+        }
+      ]
+    }
+  ]
+}
