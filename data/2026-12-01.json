@@ -1,0 +1,854 @@
+{
+  "date": "2026-12-01",
+  "status": "verified",
+  "source": "https://playdaily.org/noillirk",
+  "checkedAt": "2026-12-01T02:32:18Z",
+  "rounds": [
+    {
+      "question": "Name something people blame when dinner turns out badly",
+      "hint": "Instead of the cook, people point at the written instructions they followed.",
+      "answers": [
+        {
+          "text": "The recipe",
+          "points": 100
+        },
+        {
+          "text": "The oven",
+          "points": 64
+        },
+        {
+          "text": "Their own cooking skills",
+          "points": 64
+        },
+        {
+          "text": "Spoiled ingredients",
+          "points": 64
+        },
+        {
+          "text": "Distractions",
+          "points": 32
+        },
+        {
+          "text": "Wrong cooking time",
+          "points": 32
+        },
+        {
+          "text": "Too much salt",
+          "points": 32
+        },
+        {
+          "text": "Wrong cooking temperature",
+          "points": 32
+        },
+        {
+          "text": "Their spouse",
+          "points": 32
+        },
+        {
+          "text": "Not enough seasoning",
+          "points": 16
+        },
+        {
+          "text": "Rushing",
+          "points": 16
+        },
+        {
+          "text": "Food sticking to the pan",
+          "points": 16
+        },
+        {
+          "text": "Wrong measurements",
+          "points": 16
+        },
+        {
+          "text": "Forgotten ingredients",
+          "points": 8
+        },
+        {
+          "text": "Ingredient substitutions",
+          "points": 8
+        },
+        {
+          "text": "The kids",
+          "points": 8
+        },
+        {
+          "text": "Drinking while cooking",
+          "points": 8
+        },
+        {
+          "text": "Not following the recipe",
+          "points": 8
+        },
+        {
+          "text": "Too much water",
+          "points": 8
+        },
+        {
+          "text": "Not thawing the food",
+          "points": 8
+        },
+        {
+          "text": "Overcrowding the pan",
+          "points": 8
+        },
+        {
+          "text": "A power outage",
+          "points": 8
+        },
+        {
+          "text": "Trying a new dish",
+          "points": 8
+        },
+        {
+          "text": "Reheating it",
+          "points": 4
+        },
+        {
+          "text": "The microwave",
+          "points": 4
+        },
+        {
+          "text": "The stove",
+          "points": 4
+        },
+        {
+          "text": "A faulty timer",
+          "points": 4
+        },
+        {
+          "text": "An inaccurate thermometer",
+          "points": 4
+        },
+        {
+          "text": "High altitude",
+          "points": 4
+        },
+        {
+          "text": "The weather",
+          "points": 4
+        },
+        {
+          "text": "Wrong pan size",
+          "points": 4
+        },
+        {
+          "text": "Adding things in the wrong order",
+          "points": 4
+        },
+        {
+          "text": "Too much garlic",
+          "points": 4
+        }
+      ]
+    },
+    {
+      "question": "Name something people worry their in-laws will criticize",
+      "hint": "Think about the state of the home the in-laws are visiting.",
+      "answers": [
+        {
+          "text": "How clean their house is",
+          "points": 100
+        },
+        {
+          "text": "Their cooking",
+          "points": 64
+        },
+        {
+          "text": "How they raise their kids",
+          "points": 64
+        },
+        {
+          "text": "Their spending",
+          "points": 64
+        },
+        {
+          "text": "Their clothes",
+          "points": 32
+        },
+        {
+          "text": "Their job",
+          "points": 32
+        },
+        {
+          "text": "Their home decor",
+          "points": 32
+        },
+        {
+          "text": "Their weight",
+          "points": 32
+        },
+        {
+          "text": "How they treat their spouse",
+          "points": 32
+        },
+        {
+          "text": "The size of their home",
+          "points": 8
+        },
+        {
+          "text": "Their table manners",
+          "points": 8
+        },
+        {
+          "text": "Their religion",
+          "points": 8
+        },
+        {
+          "text": "Their politics",
+          "points": 8
+        },
+        {
+          "text": "Their hairstyle",
+          "points": 8
+        },
+        {
+          "text": "Their income",
+          "points": 8
+        },
+        {
+          "text": "Their drinking",
+          "points": 8
+        },
+        {
+          "text": "What they eat",
+          "points": 8
+        },
+        {
+          "text": "Their driving",
+          "points": 8
+        },
+        {
+          "text": "Their work ethic",
+          "points": 8
+        },
+        {
+          "text": "Their tattoos",
+          "points": 4
+        },
+        {
+          "text": "Their piercings",
+          "points": 4
+        },
+        {
+          "text": "Their taste in music",
+          "points": 4
+        },
+        {
+          "text": "Their smoking",
+          "points": 4
+        },
+        {
+          "text": "Their education",
+          "points": 4
+        },
+        {
+          "text": "Their family background",
+          "points": 4
+        },
+        {
+          "text": "Their accent",
+          "points": 4
+        },
+        {
+          "text": "Their vacation plans",
+          "points": 4
+        },
+        {
+          "text": "Their neighborhood",
+          "points": 4
+        },
+        {
+          "text": "Not having children",
+          "points": 4
+        }
+      ]
+    },
+    {
+      "question": "Name somewhere you'd hate realizing you've forgotten your wallet",
+      "hint": "Picture a full cart at the checkout with no way to pay.",
+      "answers": [
+        {
+          "text": "Grocery store",
+          "points": 100
+        },
+        {
+          "text": "Restaurant",
+          "points": 64
+        },
+        {
+          "text": "Gas station",
+          "points": 64
+        },
+        {
+          "text": "Airport",
+          "points": 64
+        },
+        {
+          "text": "Taxi",
+          "points": 32
+        },
+        {
+          "text": "Hotel",
+          "points": 32
+        },
+        {
+          "text": "Bank",
+          "points": 32
+        },
+        {
+          "text": "Movie theater",
+          "points": 32
+        },
+        {
+          "text": "Bar",
+          "points": 32
+        },
+        {
+          "text": "Toll booth",
+          "points": 8
+        },
+        {
+          "text": "Bus",
+          "points": 8
+        },
+        {
+          "text": "Train station",
+          "points": 8
+        },
+        {
+          "text": "Pharmacy",
+          "points": 8
+        },
+        {
+          "text": "Coffee shop",
+          "points": 8
+        },
+        {
+          "text": "Clothing store",
+          "points": 8
+        },
+        {
+          "text": "Parking garage",
+          "points": 8
+        },
+        {
+          "text": "Doctor's office",
+          "points": 8
+        },
+        {
+          "text": "Concert",
+          "points": 8
+        },
+        {
+          "text": "Sports stadium",
+          "points": 8
+        },
+        {
+          "text": "Gym",
+          "points": 4
+        },
+        {
+          "text": "Mechanic's shop",
+          "points": 4
+        },
+        {
+          "text": "Veterinarian's office",
+          "points": 4
+        },
+        {
+          "text": "Post office",
+          "points": 4
+        },
+        {
+          "text": "Laundromat",
+          "points": 4
+        },
+        {
+          "text": "Vending machine",
+          "points": 4
+        },
+        {
+          "text": "Food truck",
+          "points": 4
+        },
+        {
+          "text": "Farmers market",
+          "points": 4
+        },
+        {
+          "text": "Flea market",
+          "points": 4
+        },
+        {
+          "text": "Courthouse",
+          "points": 4
+        }
+      ]
+    },
+    {
+      "question": "Name something you might receive in a gift basket",
+      "hint": "Think of the fresh, healthy item tucked under the packaged treats.",
+      "answers": [
+        {
+          "text": "Fruit",
+          "points": 100
+        },
+        {
+          "text": "Candy",
+          "points": 64
+        },
+        {
+          "text": "Lotion",
+          "points": 64
+        },
+        {
+          "text": "Wine",
+          "points": 64
+        },
+        {
+          "text": "Bath oil",
+          "points": 32
+        },
+        {
+          "text": "Cheese",
+          "points": 32
+        },
+        {
+          "text": "Crackers",
+          "points": 32
+        },
+        {
+          "text": "Cookies",
+          "points": 32
+        },
+        {
+          "text": "Soap",
+          "points": 32
+        },
+        {
+          "text": "Candle",
+          "points": 8
+        },
+        {
+          "text": "Coffee",
+          "points": 8
+        },
+        {
+          "text": "Tea",
+          "points": 8
+        },
+        {
+          "text": "Nuts",
+          "points": 8
+        },
+        {
+          "text": "Jam",
+          "points": 8
+        },
+        {
+          "text": "Honey",
+          "points": 8
+        },
+        {
+          "text": "Popcorn",
+          "points": 8
+        },
+        {
+          "text": "Pretzels",
+          "points": 8
+        },
+        {
+          "text": "Chips",
+          "points": 8
+        },
+        {
+          "text": "Sausage",
+          "points": 8
+        },
+        {
+          "text": "Shampoo",
+          "points": 4
+        },
+        {
+          "text": "Lip balm",
+          "points": 4
+        },
+        {
+          "text": "Perfume",
+          "points": 4
+        },
+        {
+          "text": "Flowers",
+          "points": 4
+        },
+        {
+          "text": "Gift card",
+          "points": 4
+        },
+        {
+          "text": "Stuffed animal",
+          "points": 4
+        },
+        {
+          "text": "A mug",
+          "points": 4
+        },
+        {
+          "text": "A book",
+          "points": 4
+        },
+        {
+          "text": "A greeting card",
+          "points": 4
+        },
+        {
+          "text": "A blanket",
+          "points": 4
+        }
+      ]
+    },
+    {
+      "question": "Name something you associate with a mummy",
+      "hint": "Think of where the pyramids stand before what is wrapped inside.",
+      "answers": [
+        {
+          "text": "Egypt",
+          "points": 100
+        },
+        {
+          "text": "Bandages",
+          "points": 64
+        },
+        {
+          "text": "Tomb",
+          "points": 64
+        },
+        {
+          "text": "Pyramid",
+          "points": 32
+        },
+        {
+          "text": "Coffin",
+          "points": 32
+        },
+        {
+          "text": "Pharaoh",
+          "points": 32
+        },
+        {
+          "text": "Ancient",
+          "points": 32
+        },
+        {
+          "text": "Curse",
+          "points": 32
+        },
+        {
+          "text": "King Tut",
+          "points": 16
+        },
+        {
+          "text": "Dead body",
+          "points": 16
+        },
+        {
+          "text": "Halloween",
+          "points": 16
+        },
+        {
+          "text": "Desert",
+          "points": 8
+        },
+        {
+          "text": "Nile River",
+          "points": 8
+        },
+        {
+          "text": "Hieroglyphics",
+          "points": 8
+        },
+        {
+          "text": "Archaeologist",
+          "points": 8
+        },
+        {
+          "text": "Museum",
+          "points": 8
+        },
+        {
+          "text": "Monster movie",
+          "points": 8
+        },
+        {
+          "text": "Scary",
+          "points": 8
+        },
+        {
+          "text": "Embalming",
+          "points": 8
+        },
+        {
+          "text": "Gold",
+          "points": 8
+        },
+        {
+          "text": "Treasure",
+          "points": 8
+        },
+        {
+          "text": "Cobwebs",
+          "points": 4
+        },
+        {
+          "text": "Beetles",
+          "points": 4
+        },
+        {
+          "text": "Anubis",
+          "points": 4
+        },
+        {
+          "text": "Spells",
+          "points": 4
+        },
+        {
+          "text": "Mummy's hand",
+          "points": 4
+        },
+        {
+          "text": "Stone chamber",
+          "points": 4
+        },
+        {
+          "text": "Torchlight",
+          "points": 4
+        }
+      ]
+    },
+    {
+      "question": "Name something a teen is more likely than their parents to do to their appearance",
+      "hint": "Picture a bold new color on top of the head that parents would never try.",
+      "answers": [
+        {
+          "text": "Dye hair",
+          "points": 100
+        },
+        {
+          "text": "Get a tattoo",
+          "points": 64
+        },
+        {
+          "text": "Get a piercing",
+          "points": 64
+        },
+        {
+          "text": "Wear makeup",
+          "points": 64
+        },
+        {
+          "text": "Change their hairstyle",
+          "points": 16
+        },
+        {
+          "text": "Get a dramatic haircut",
+          "points": 16
+        },
+        {
+          "text": "Shave their head",
+          "points": 16
+        },
+        {
+          "text": "Wear trendy clothes",
+          "points": 16
+        },
+        {
+          "text": "Wear revealing clothes",
+          "points": 16
+        },
+        {
+          "text": "Wear ripped jeans",
+          "points": 4
+        },
+        {
+          "text": "Wear a crop top",
+          "points": 4
+        },
+        {
+          "text": "Wear a wig",
+          "points": 4
+        },
+        {
+          "text": "Wear false eyelashes",
+          "points": 4
+        },
+        {
+          "text": "Paint their nails",
+          "points": 4
+        },
+        {
+          "text": "Get long acrylic nails",
+          "points": 4
+        },
+        {
+          "text": "Wear a lot of jewelry",
+          "points": 4
+        },
+        {
+          "text": "Wear a choker",
+          "points": 4
+        },
+        {
+          "text": "Wear a hat indoors",
+          "points": 4
+        },
+        {
+          "text": "Wear sunglasses indoors",
+          "points": 4
+        }
+      ]
+    },
+    {
+      "question": "Name something grandparents keep after buying a new appliance",
+      "hint": "It's big, sturdy and brown, and too useful to throw away.",
+      "answers": [
+        {
+          "text": "The box",
+          "points": 100
+        },
+        {
+          "text": "The receipt",
+          "points": 64
+        },
+        {
+          "text": "The old appliance",
+          "points": 64
+        },
+        {
+          "text": "Instruction manual",
+          "points": 64
+        },
+        {
+          "text": "Warranty papers",
+          "points": 32
+        },
+        {
+          "text": "Packing foam",
+          "points": 32
+        },
+        {
+          "text": "Plastic bags",
+          "points": 32
+        },
+        {
+          "text": "Power cord",
+          "points": 32
+        },
+        {
+          "text": "Twist ties",
+          "points": 32
+        },
+        {
+          "text": "Bubble wrap",
+          "points": 16
+        },
+        {
+          "text": "Screws",
+          "points": 16
+        },
+        {
+          "text": "Rubber bands",
+          "points": 16
+        },
+        {
+          "text": "Coupons",
+          "points": 16
+        },
+        {
+          "text": "Packing paper",
+          "points": 16
+        },
+        {
+          "text": "Rebate form",
+          "points": 8
+        },
+        {
+          "text": "Registration card",
+          "points": 8
+        },
+        {
+          "text": "Remote control",
+          "points": 8
+        },
+        {
+          "text": "Batteries",
+          "points": 8
+        },
+        {
+          "text": "Hoses",
+          "points": 8
+        },
+        {
+          "text": "Tools included with it",
+          "points": 8
+        },
+        {
+          "text": "Mounting brackets",
+          "points": 8
+        },
+        {
+          "text": "Removable racks",
+          "points": 8
+        },
+        {
+          "text": "Control knobs",
+          "points": 8
+        },
+        {
+          "text": "Light bulbs",
+          "points": 8
+        },
+        {
+          "text": "Energy rating label",
+          "points": 4
+        },
+        {
+          "text": "Serial number sticker",
+          "points": 4
+        },
+        {
+          "text": "Repair service phone number",
+          "points": 4
+        },
+        {
+          "text": "Financing paperwork",
+          "points": 4
+        },
+        {
+          "text": "Protective plastic film",
+          "points": 4
+        },
+        {
+          "text": "Cardboard inserts",
+          "points": 4
+        },
+        {
+          "text": "Appliance cover",
+          "points": 4
+        },
+        {
+          "text": "Drain plug",
+          "points": 4
+        },
+        {
+          "text": "Sales advertisement",
+          "points": 4
+        },
+        {
+          "text": "Written measurements",
+          "points": 4
+        }
+      ]
+    }
+  ]
+}
