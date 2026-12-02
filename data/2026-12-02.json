@@ -1,0 +1,742 @@
+{
+  "date": "2026-12-02",
+  "status": "verified",
+  "source": "https://playdaily.org/noillirk",
+  "checkedAt": "2026-12-02T08:10:26Z",
+  "rounds": [
+    {
+      "question": "Name something extra you'd wear to strip poker to delay taking off the essentials",
+      "hint": "Picture the easiest extra layer to add, worn at the very bottom of your outfit.",
+      "answers": [
+        {
+          "text": "Socks",
+          "points": 100
+        },
+        {
+          "text": "Undershirt",
+          "points": 64
+        },
+        {
+          "text": "Jacket",
+          "points": 64
+        },
+        {
+          "text": "Scarf",
+          "points": 64
+        },
+        {
+          "text": "Thermals",
+          "points": 32
+        },
+        {
+          "text": "Hat",
+          "points": 32
+        },
+        {
+          "text": "Shoes",
+          "points": 16
+        },
+        {
+          "text": "Gloves",
+          "points": 16
+        },
+        {
+          "text": "Tie",
+          "points": 16
+        },
+        {
+          "text": "Belt",
+          "points": 8
+        },
+        {
+          "text": "Vest",
+          "points": 8
+        },
+        {
+          "text": "Sweater",
+          "points": 8
+        },
+        {
+          "text": "Hoodie",
+          "points": 8
+        },
+        {
+          "text": "Button-down shirt",
+          "points": 8
+        },
+        {
+          "text": "Pants",
+          "points": 8
+        },
+        {
+          "text": "Shorts",
+          "points": 8
+        },
+        {
+          "text": "Skirt",
+          "points": 4
+        },
+        {
+          "text": "Dress",
+          "points": 4
+        },
+        {
+          "text": "Bathrobe",
+          "points": 4
+        },
+        {
+          "text": "Apron",
+          "points": 4
+        },
+        {
+          "text": "Suspenders",
+          "points": 4
+        },
+        {
+          "text": "Bow tie",
+          "points": 4
+        },
+        {
+          "text": "Bandana",
+          "points": 4
+        },
+        {
+          "text": "Headband",
+          "points": 4
+        },
+        {
+          "text": "Wristband",
+          "points": 4
+        },
+        {
+          "text": "Leg warmers",
+          "points": 4
+        }
+      ]
+    },
+    {
+      "question": "Name something a kid is told not to do at the grocery store",
+      "hint": "It's about moving away from the parent's side too fast.",
+      "answers": [
+        {
+          "text": "Run ahead",
+          "points": 100
+        },
+        {
+          "text": "Touch anything",
+          "points": 64
+        },
+        {
+          "text": "Steal",
+          "points": 64
+        },
+        {
+          "text": "Scream",
+          "points": 64
+        },
+        {
+          "text": "Beg for junk food",
+          "points": 32
+        },
+        {
+          "text": "Eat food",
+          "points": 32
+        },
+        {
+          "text": "Ask for toys",
+          "points": 16
+        },
+        {
+          "text": "Throw a tantrum",
+          "points": 16
+        },
+        {
+          "text": "Climb on the cart",
+          "points": 16
+        },
+        {
+          "text": "Stand up in the cart",
+          "points": 4
+        },
+        {
+          "text": "Push the cart",
+          "points": 4
+        },
+        {
+          "text": "Ride on the cart",
+          "points": 4
+        },
+        {
+          "text": "Play with the cart",
+          "points": 4
+        },
+        {
+          "text": "Leave the cart",
+          "points": 4
+        },
+        {
+          "text": "Wander off",
+          "points": 4
+        },
+        {
+          "text": "Hide from their parents",
+          "points": 4
+        },
+        {
+          "text": "Play in the aisles",
+          "points": 4
+        },
+        {
+          "text": "Block the aisle",
+          "points": 4
+        },
+        {
+          "text": "Bump into people",
+          "points": 4
+        }
+      ]
+    },
+    {
+      "question": "Name something you might see a lifeguard carrying",
+      "hint": "A small device around the neck that makes a piercing sound.",
+      "answers": [
+        {
+          "text": "Whistle",
+          "points": 100
+        },
+        {
+          "text": "Life preserver",
+          "points": 64
+        },
+        {
+          "text": "Towel",
+          "points": 64
+        },
+        {
+          "text": "Surfboard",
+          "points": 64
+        },
+        {
+          "text": "Person",
+          "points": 32
+        },
+        {
+          "text": "Sunscreen",
+          "points": 16
+        },
+        {
+          "text": "Sunglasses",
+          "points": 16
+        },
+        {
+          "text": "First aid kit",
+          "points": 16
+        },
+        {
+          "text": "Walkie-talkie",
+          "points": 16
+        },
+        {
+          "text": "Water bottle",
+          "points": 8
+        },
+        {
+          "text": "Binoculars",
+          "points": 8
+        },
+        {
+          "text": "Rescue rope",
+          "points": 8
+        },
+        {
+          "text": "Megaphone",
+          "points": 8
+        },
+        {
+          "text": "Clipboard",
+          "points": 8
+        },
+        {
+          "text": "Phone",
+          "points": 8
+        },
+        {
+          "text": "Keys",
+          "points": 4
+        },
+        {
+          "text": "Flashlight",
+          "points": 4
+        },
+        {
+          "text": "Rescue board",
+          "points": 4
+        },
+        {
+          "text": "Umbrella",
+          "points": 4
+        },
+        {
+          "text": "Beach chair",
+          "points": 4
+        },
+        {
+          "text": "Cooler",
+          "points": 4
+        },
+        {
+          "text": "Swim fins",
+          "points": 4
+        },
+        {
+          "text": "Goggles",
+          "points": 4
+        },
+        {
+          "text": "Snorkel",
+          "points": 4
+        },
+        {
+          "text": "Boogie board",
+          "points": 4
+        }
+      ]
+    },
+    {
+      "question": "Besides passengers, name someone you might see at a subway station",
+      "hint": "The uniformed officer keeping order on the platform.",
+      "answers": [
+        {
+          "text": "Police",
+          "points": 100
+        },
+        {
+          "text": "Conductor",
+          "points": 64
+        },
+        {
+          "text": "Homeless person",
+          "points": 64
+        },
+        {
+          "text": "Ticket takers",
+          "points": 64
+        },
+        {
+          "text": "Performer",
+          "points": 32
+        },
+        {
+          "text": "Security guard",
+          "points": 16
+        },
+        {
+          "text": "Train operator",
+          "points": 16
+        },
+        {
+          "text": "Ticket seller",
+          "points": 16
+        },
+        {
+          "text": "Janitor",
+          "points": 16
+        },
+        {
+          "text": "Station manager",
+          "points": 8
+        },
+        {
+          "text": "Maintenance worker",
+          "points": 8
+        },
+        {
+          "text": "Construction worker",
+          "points": 4
+        },
+        {
+          "text": "Electrician",
+          "points": 4
+        },
+        {
+          "text": "Plumber",
+          "points": 4
+        },
+        {
+          "text": "Exterminator",
+          "points": 4
+        },
+        {
+          "text": "Firefighter",
+          "points": 4
+        },
+        {
+          "text": "Paramedic",
+          "points": 4
+        },
+        {
+          "text": "Food vendor",
+          "points": 4
+        },
+        {
+          "text": "Newspaper seller",
+          "points": 4
+        },
+        {
+          "text": "Panhandler",
+          "points": 4
+        },
+        {
+          "text": "Preacher",
+          "points": 4
+        }
+      ]
+    },
+    {
+      "question": "Name something people donate to charity during the holidays",
+      "hint": "Think of what fills the collection bins at the supermarket entrance.",
+      "answers": [
+        {
+          "text": "Food",
+          "points": 100
+        },
+        {
+          "text": "Money",
+          "points": 64
+        },
+        {
+          "text": "Clothing",
+          "points": 64
+        },
+        {
+          "text": "Toys",
+          "points": 64
+        },
+        {
+          "text": "Books",
+          "points": 16
+        },
+        {
+          "text": "Blankets",
+          "points": 8
+        },
+        {
+          "text": "Blood",
+          "points": 8
+        },
+        {
+          "text": "Volunteer time",
+          "points": 8
+        },
+        {
+          "text": "Furniture",
+          "points": 8
+        },
+        {
+          "text": "Toiletries",
+          "points": 4
+        },
+        {
+          "text": "Diapers",
+          "points": 4
+        },
+        {
+          "text": "Pet supplies",
+          "points": 4
+        },
+        {
+          "text": "School supplies",
+          "points": 4
+        },
+        {
+          "text": "Electronics",
+          "points": 4
+        },
+        {
+          "text": "Bedding",
+          "points": 4
+        },
+        {
+          "text": "Towels",
+          "points": 4
+        },
+        {
+          "text": "Kitchenware",
+          "points": 4
+        },
+        {
+          "text": "Appliances",
+          "points": 4
+        },
+        {
+          "text": "Medical supplies",
+          "points": 4
+        }
+      ]
+    },
+    {
+      "question": "Name something a store might sell out of on a really hot day",
+      "hint": "The most basic thing everyone reaches for when the temperature soars.",
+      "answers": [
+        {
+          "text": "Water",
+          "points": 100
+        },
+        {
+          "text": "Shorts",
+          "points": 64
+        },
+        {
+          "text": "Sunscreen",
+          "points": 64
+        },
+        {
+          "text": "Tank tops",
+          "points": 64
+        },
+        {
+          "text": "Fans",
+          "points": 32
+        },
+        {
+          "text": "Air conditioners",
+          "points": 32
+        },
+        {
+          "text": "Bathing suits",
+          "points": 32
+        },
+        {
+          "text": "Ice cream",
+          "points": 32
+        },
+        {
+          "text": "Ice",
+          "points": 32
+        },
+        {
+          "text": "Sunglasses",
+          "points": 16
+        },
+        {
+          "text": "Sandals",
+          "points": 16
+        },
+        {
+          "text": "Flip-flops",
+          "points": 16
+        },
+        {
+          "text": "Coolers",
+          "points": 16
+        },
+        {
+          "text": "Soda",
+          "points": 8
+        },
+        {
+          "text": "Popsicles",
+          "points": 8
+        },
+        {
+          "text": "Lemonade",
+          "points": 8
+        },
+        {
+          "text": "Hats",
+          "points": 8
+        },
+        {
+          "text": "Umbrellas",
+          "points": 8
+        },
+        {
+          "text": "Beach towels",
+          "points": 8
+        },
+        {
+          "text": "T-shirts",
+          "points": 8
+        },
+        {
+          "text": "Dresses",
+          "points": 8
+        },
+        {
+          "text": "Portable misters",
+          "points": 8
+        },
+        {
+          "text": "Kiddie pools",
+          "points": 8
+        },
+        {
+          "text": "Cooling towels",
+          "points": 4
+        },
+        {
+          "text": "Popsicle molds",
+          "points": 4
+        },
+        {
+          "text": "Ice cube trays",
+          "points": 4
+        },
+        {
+          "text": "Curtains",
+          "points": 4
+        },
+        {
+          "text": "Window shades",
+          "points": 4
+        },
+        {
+          "text": "Cotton sheets",
+          "points": 4
+        }
+      ]
+    },
+    {
+      "question": "Name a place your dad talks to complete strangers",
+      "hint": "A daily errand where he ends up chatting with someone in the checkout line.",
+      "answers": [
+        {
+          "text": "Grocery store",
+          "points": 100
+        },
+        {
+          "text": "Bar",
+          "points": 64
+        },
+        {
+          "text": "Hardware store",
+          "points": 64
+        },
+        {
+          "text": "Gas station",
+          "points": 64
+        },
+        {
+          "text": "Restaurant",
+          "points": 32
+        },
+        {
+          "text": "Park",
+          "points": 32
+        },
+        {
+          "text": "Work",
+          "points": 32
+        },
+        {
+          "text": "Sporting event",
+          "points": 32
+        },
+        {
+          "text": "Church",
+          "points": 32
+        },
+        {
+          "text": "Airport",
+          "points": 16
+        },
+        {
+          "text": "Gym",
+          "points": 16
+        },
+        {
+          "text": "Doctor's waiting room",
+          "points": 16
+        },
+        {
+          "text": "Golf course",
+          "points": 16
+        },
+        {
+          "text": "Beach",
+          "points": 16
+        },
+        {
+          "text": "Bank",
+          "points": 8
+        },
+        {
+          "text": "Post office",
+          "points": 8
+        },
+        {
+          "text": "Barbershop",
+          "points": 8
+        },
+        {
+          "text": "Bus stop",
+          "points": 8
+        },
+        {
+          "text": "Elevator",
+          "points": 8
+        },
+        {
+          "text": "Campground",
+          "points": 8
+        },
+        {
+          "text": "Fishing pier",
+          "points": 8
+        },
+        {
+          "text": "On the sidewalk",
+          "points": 8
+        },
+        {
+          "text": "Movie theater",
+          "points": 8
+        },
+        {
+          "text": "Car show",
+          "points": 8
+        },
+        {
+          "text": "Laundromat",
+          "points": 4
+        },
+        {
+          "text": "Bowling alley",
+          "points": 4
+        },
+        {
+          "text": "Casino",
+          "points": 4
+        },
+        {
+          "text": "Hotel lobby",
+          "points": 4
+        },
+        {
+          "text": "Library",
+          "points": 4
+        },
+        {
+          "text": "Yard sale",
+          "points": 4
+        },
+        {
+          "text": "Auto repair shop",
+          "points": 4
+        },
+        {
+          "text": "DMV",
+          "points": 4
+        },
+        {
+          "text": "Train",
+          "points": 4
+        },
+        {
+          "text": "Ferry",
+          "points": 4
+        }
+      ]
+    }
+  ]
+}
