@@ -1,0 +1,678 @@
+{
+  "date": "2026-12-13",
+  "status": "verified",
+  "source": "https://playdaily.org/noillirk",
+  "checkedAt": "2026-12-13T12:36:21Z",
+  "rounds": [
+    {
+      "question": "Name something a parent suggests when a kid says they're bored",
+      "hint": "The classic quiet indoor activity a parent offers instead of a screen.",
+      "answers": [
+        {
+          "text": "Read a book",
+          "points": 100
+        },
+        {
+          "text": "Go outside",
+          "points": 64
+        },
+        {
+          "text": "Clean",
+          "points": 64
+        },
+        {
+          "text": "Finish homework",
+          "points": 64
+        },
+        {
+          "text": "Play a game",
+          "points": 32
+        },
+        {
+          "text": "Watch TV",
+          "points": 16
+        },
+        {
+          "text": "Draw a picture",
+          "points": 16
+        },
+        {
+          "text": "Color",
+          "points": 16
+        },
+        {
+          "text": "Call a friend",
+          "points": 16
+        },
+        {
+          "text": "Take a nap",
+          "points": 8
+        },
+        {
+          "text": "Make something",
+          "points": 8
+        },
+        {
+          "text": "Listen to music",
+          "points": 8
+        },
+        {
+          "text": "Play with toys",
+          "points": 8
+        },
+        {
+          "text": "Watch a movie",
+          "points": 8
+        },
+        {
+          "text": "Write a story",
+          "points": 8
+        },
+        {
+          "text": "Write in a journal",
+          "points": 8
+        },
+        {
+          "text": "Do a puzzle",
+          "points": 8
+        },
+        {
+          "text": "Build with blocks",
+          "points": 8
+        },
+        {
+          "text": "Play with the dog",
+          "points": 8
+        },
+        {
+          "text": "Write a letter",
+          "points": 4
+        },
+        {
+          "text": "Make a paper airplane",
+          "points": 4
+        },
+        {
+          "text": "Try origami",
+          "points": 4
+        },
+        {
+          "text": "Look at old photos",
+          "points": 4
+        },
+        {
+          "text": "Learn something new",
+          "points": 4
+        },
+        {
+          "text": "Do a science experiment",
+          "points": 4
+        },
+        {
+          "text": "Make a wish list",
+          "points": 4
+        },
+        {
+          "text": "Plan a party",
+          "points": 4
+        },
+        {
+          "text": "Meditate",
+          "points": 4
+        },
+        {
+          "text": "Make a scrapbook",
+          "points": 4
+        }
+      ]
+    },
+    {
+      "question": "We asked 100 wives: name a makeup item your husband wouldn't know what to do with",
+      "hint": "The fiddly eye product with a wand that most men would poke themselves with.",
+      "answers": [
+        {
+          "text": "Mascara",
+          "points": 100
+        },
+        {
+          "text": "Eyeliner",
+          "points": 64
+        },
+        {
+          "text": "Eyelash curler",
+          "points": 64
+        },
+        {
+          "text": "Foundation",
+          "points": 64
+        },
+        {
+          "text": "Blush",
+          "points": 32
+        },
+        {
+          "text": "Applicator",
+          "points": 32
+        },
+        {
+          "text": "Lipstick",
+          "points": 16
+        },
+        {
+          "text": "Eyeshadow",
+          "points": 16
+        },
+        {
+          "text": "Concealer",
+          "points": 16
+        },
+        {
+          "text": "Lip gloss",
+          "points": 8
+        },
+        {
+          "text": "Lip liner",
+          "points": 8
+        },
+        {
+          "text": "Face primer",
+          "points": 8
+        },
+        {
+          "text": "Setting spray",
+          "points": 4
+        },
+        {
+          "text": "Face powder",
+          "points": 4
+        },
+        {
+          "text": "Bronzer",
+          "points": 4
+        },
+        {
+          "text": "Highlighter",
+          "points": 4
+        },
+        {
+          "text": "False eyelashes",
+          "points": 4
+        },
+        {
+          "text": "Lash glue",
+          "points": 4
+        },
+        {
+          "text": "Beauty sponge",
+          "points": 4
+        },
+        {
+          "text": "Eyebrow pencil",
+          "points": 4
+        },
+        {
+          "text": "Brow gel",
+          "points": 4
+        },
+        {
+          "text": "Lip balm",
+          "points": 4
+        }
+      ]
+    },
+    {
+      "question": "Name a place where you hear people being paged over a loudspeaker",
+      "hint": "Where a voice calls for a doctor by name over the intercom.",
+      "answers": [
+        {
+          "text": "Hospital",
+          "points": 100
+        },
+        {
+          "text": "Airport",
+          "points": 64
+        },
+        {
+          "text": "School",
+          "points": 64
+        },
+        {
+          "text": "Store",
+          "points": 64
+        },
+        {
+          "text": "Train station",
+          "points": 16
+        },
+        {
+          "text": "Bus station",
+          "points": 8
+        },
+        {
+          "text": "Office",
+          "points": 8
+        },
+        {
+          "text": "Factory",
+          "points": 8
+        },
+        {
+          "text": "Hotel",
+          "points": 8
+        },
+        {
+          "text": "Restaurant",
+          "points": 4
+        },
+        {
+          "text": "Shopping mall",
+          "points": 4
+        },
+        {
+          "text": "Amusement park",
+          "points": 4
+        },
+        {
+          "text": "Stadium",
+          "points": 4
+        },
+        {
+          "text": "Convention center",
+          "points": 4
+        },
+        {
+          "text": "Cruise ship",
+          "points": 4
+        },
+        {
+          "text": "Casino",
+          "points": 4
+        },
+        {
+          "text": "Library",
+          "points": 4
+        },
+        {
+          "text": "Church",
+          "points": 4
+        },
+        {
+          "text": "Military base",
+          "points": 4
+        }
+      ]
+    },
+    {
+      "question": "Name a reason a teenage boy would have for wearing a suit",
+      "hint": "A formal family celebration that calls for everyone to dress up.",
+      "answers": [
+        {
+          "text": "Wedding",
+          "points": 100
+        },
+        {
+          "text": "Church",
+          "points": 64
+        },
+        {
+          "text": "Prom",
+          "points": 64
+        },
+        {
+          "text": "Funeral",
+          "points": 64
+        },
+        {
+          "text": "Graduation",
+          "points": 32
+        },
+        {
+          "text": "Job interview",
+          "points": 16
+        },
+        {
+          "text": "First day of work",
+          "points": 16
+        },
+        {
+          "text": "School dress code",
+          "points": 8
+        },
+        {
+          "text": "School dance",
+          "points": 8
+        },
+        {
+          "text": "Homecoming",
+          "points": 4
+        },
+        {
+          "text": "Date",
+          "points": 4
+        },
+        {
+          "text": "Fancy dinner",
+          "points": 4
+        },
+        {
+          "text": "Party",
+          "points": 4
+        },
+        {
+          "text": "Award ceremony",
+          "points": 4
+        },
+        {
+          "text": "Court appearance",
+          "points": 4
+        },
+        {
+          "text": "School play",
+          "points": 4
+        },
+        {
+          "text": "Band performance",
+          "points": 4
+        },
+        {
+          "text": "Choir performance",
+          "points": 4
+        },
+        {
+          "text": "Orchestra concert",
+          "points": 4
+        }
+      ]
+    },
+    {
+      "question": "Name something you might ask a professional to install in your kitchen",
+      "hint": "The labor-saving appliance under the counter that handles the cleanup.",
+      "answers": [
+        {
+          "text": "Dishwasher",
+          "points": 100
+        },
+        {
+          "text": "Stove",
+          "points": 64
+        },
+        {
+          "text": "Refrigerator",
+          "points": 32
+        },
+        {
+          "text": "Sink",
+          "points": 32
+        },
+        {
+          "text": "Cabinets",
+          "points": 32
+        },
+        {
+          "text": "Countertops",
+          "points": 32
+        },
+        {
+          "text": "Garbage disposal",
+          "points": 32
+        },
+        {
+          "text": "Microwave",
+          "points": 16
+        },
+        {
+          "text": "Flooring",
+          "points": 16
+        },
+        {
+          "text": "Oven",
+          "points": 8
+        },
+        {
+          "text": "Faucet",
+          "points": 8
+        },
+        {
+          "text": "Light fixtures",
+          "points": 8
+        },
+        {
+          "text": "Backsplash",
+          "points": 8
+        },
+        {
+          "text": "Kitchen island",
+          "points": 8
+        },
+        {
+          "text": "Range hood",
+          "points": 8
+        },
+        {
+          "text": "Water filter",
+          "points": 8
+        },
+        {
+          "text": "Electrical outlets",
+          "points": 8
+        },
+        {
+          "text": "Plumbing",
+          "points": 8
+        },
+        {
+          "text": "Pantry",
+          "points": 8
+        }
+      ]
+    },
+    {
+      "question": "Besides fly, name something birds do a lot of",
+      "hint": "The messy side effect of all that eating, usually aimed at your car.",
+      "answers": [
+        {
+          "text": "Poop",
+          "points": 100
+        },
+        {
+          "text": "Eat",
+          "points": 64
+        },
+        {
+          "text": "Chirp",
+          "points": 32
+        },
+        {
+          "text": "Lay eggs",
+          "points": 32
+        },
+        {
+          "text": "Build nests",
+          "points": 32
+        },
+        {
+          "text": "Migrate",
+          "points": 32
+        },
+        {
+          "text": "Peck",
+          "points": 32
+        },
+        {
+          "text": "Flap their wings",
+          "points": 16
+        },
+        {
+          "text": "Sleep",
+          "points": 16
+        },
+        {
+          "text": "Perch",
+          "points": 16
+        },
+        {
+          "text": "Hop",
+          "points": 16
+        },
+        {
+          "text": "Squawk",
+          "points": 16
+        },
+        {
+          "text": "Hunt",
+          "points": 16
+        },
+        {
+          "text": "Preen",
+          "points": 16
+        },
+        {
+          "text": "Walk",
+          "points": 8
+        },
+        {
+          "text": "Land",
+          "points": 8
+        },
+        {
+          "text": "Take off",
+          "points": 8
+        },
+        {
+          "text": "Swim",
+          "points": 8
+        },
+        {
+          "text": "Drink water",
+          "points": 8
+        },
+        {
+          "text": "Feed their babies",
+          "points": 8
+        },
+        {
+          "text": "Sit on eggs",
+          "points": 8
+        },
+        {
+          "text": "Mate",
+          "points": 8
+        },
+        {
+          "text": "Gather twigs",
+          "points": 8
+        },
+        {
+          "text": "Scratch the ground",
+          "points": 8
+        }
+      ]
+    },
+    {
+      "question": "Name a sport a tough guy might think is wimpy",
+      "hint": "The slow country-club game played in pleated pants with a tiny ball.",
+      "answers": [
+        {
+          "text": "Golf",
+          "points": 100
+        },
+        {
+          "text": "Tennis",
+          "points": 64
+        },
+        {
+          "text": "Soccer",
+          "points": 64
+        },
+        {
+          "text": "Ping pong",
+          "points": 64
+        },
+        {
+          "text": "Swimming",
+          "points": 32
+        },
+        {
+          "text": "Bowling",
+          "points": 32
+        },
+        {
+          "text": "Badminton",
+          "points": 16
+        },
+        {
+          "text": "Volleyball",
+          "points": 16
+        },
+        {
+          "text": "Figure skating",
+          "points": 16
+        },
+        {
+          "text": "Gymnastics",
+          "points": 8
+        },
+        {
+          "text": "Pickleball",
+          "points": 8
+        },
+        {
+          "text": "Croquet",
+          "points": 8
+        },
+        {
+          "text": "Softball",
+          "points": 8
+        },
+        {
+          "text": "Baseball",
+          "points": 8
+        },
+        {
+          "text": "Basketball",
+          "points": 8
+        },
+        {
+          "text": "Running",
+          "points": 4
+        },
+        {
+          "text": "Cycling",
+          "points": 4
+        },
+        {
+          "text": "Diving",
+          "points": 4
+        },
+        {
+          "text": "Cheerleading",
+          "points": 4
+        },
+        {
+          "text": "Competitive dance",
+          "points": 4
+        },
+        {
+          "text": "Darts",
+          "points": 4
+        },
+        {
+          "text": "Billiards",
+          "points": 4
+        },
+        {
+          "text": "Archery",
+          "points": 4
+        },
+        {
+          "text": "Fishing",
+          "points": 4
+        },
+        {
+          "text": "Chess",
+          "points": 4
+        }
+      ]
+    }
+  ]
+}
